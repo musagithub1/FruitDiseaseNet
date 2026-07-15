@@ -1,0 +1,9 @@
+# Tested with 64-bit Python 3.12.
+tensorflow==2.21.0
+keras==3.13.2
+numpy==2.2.6
+Pillow==12.3.0
+streamlit==1.59.2
+streamlit-webrtc==0.76.0
+aiortc==1.15.0
+av==17.0.0

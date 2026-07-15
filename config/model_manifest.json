@@ -1,0 +1,27 @@
+{
+  "model_file": "best_fruitdiseasenet.keras",
+  "model_name": "FruitDiseaseNet",
+  "sha256": "671835a396bc7edf9544495d12264b1fc1f2844429947053167368c6ff66a25d",
+  "size_bytes": 34611822,
+  "archive_type": "complete_keras_model",
+  "keras_saved_version": "3.13.2",
+  "saved_at": "2026-07-15T13:52:46",
+  "input_name": "fruit_image",
+  "input_shape": [
+    null,
+    224,
+    224,
+    3
+  ],
+  "input_dtype": "float32",
+  "input_range": "0-255",
+  "output_name": "condition_prediction",
+  "output_classes": 14,
+  "required_layers": [
+    "rescale_to_0_1",
+    "dataset_standardization",
+    "stage4_block2_out",
+    "condition_prediction"
+  ],
+  "notes": "Load as a complete Keras model with compile=False. Do not rescale pixels in the app because preprocessing is embedded in the model."
+}

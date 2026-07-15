@@ -1,0 +1,86 @@
+{
+  "bacterial_mango": {
+    "display_name": "Mango: bacterial disease",
+    "fruit": "Mango",
+    "condition": "Bacterial disease",
+    "category": "Disease"
+  },
+  "black_spoted_apple": {
+    "display_name": "Apple: black spot",
+    "fruit": "Apple",
+    "condition": "Black spot",
+    "category": "Disease"
+  },
+  "black_spotted_orange": {
+    "display_name": "Orange: black spot",
+    "fruit": "Orange",
+    "condition": "Black spot",
+    "category": "Disease"
+  },
+  "diseased_affected_orange": {
+    "display_name": "Orange: disease affected",
+    "fruit": "Orange",
+    "condition": "Disease affected",
+    "category": "Disease"
+  },
+  "fresh_apple": {
+    "display_name": "Apple: fresh",
+    "fruit": "Apple",
+    "condition": "Fresh",
+    "category": "Healthy"
+  },
+  "fresh_mango": {
+    "display_name": "Mango: fresh",
+    "fruit": "Mango",
+    "condition": "Fresh",
+    "category": "Healthy"
+  },
+  "fresh_orange": {
+    "display_name": "Orange: fresh",
+    "fruit": "Orange",
+    "condition": "Fresh",
+    "category": "Healthy"
+  },
+  "fungal_mango": {
+    "display_name": "Mango: fungal disease",
+    "fruit": "Mango",
+    "condition": "Fungal disease",
+    "category": "Disease"
+  },
+  "green_orange": {
+    "display_name": "Orange: green or unripe",
+    "fruit": "Orange",
+    "condition": "Green or unripe",
+    "category": "Maturity"
+  },
+  "rotten_apple": {
+    "display_name": "Apple: rotten",
+    "fruit": "Apple",
+    "condition": "Rotten",
+    "category": "Spoilage"
+  },
+  "rotten_mango": {
+    "display_name": "Mango: rotten",
+    "fruit": "Mango",
+    "condition": "Rotten",
+    "category": "Spoilage"
+  },
+  "rotten_orange": {
+    "display_name": "Orange: rotten",
+    "fruit": "Orange",
+    "condition": "Rotten",
+    "category": "Spoilage"
+  },
+  "scab_apple": {
+    "display_name": "Apple: scab",
+    "fruit": "Apple",
+    "condition": "Scab",
+    "category": "Disease"
+  },
+  "scab_mango": {
+    "display_name": "Mango: scab",
+    "fruit": "Mango",
+    "condition": "Scab",
+    "category": "Disease"
+  }
+}

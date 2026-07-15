@@ -1,0 +1,25 @@
+{
+  "app_name": "FruitDiseaseNet Studio",
+  "model_path": "models/best_fruitdiseasenet.keras",
+  "data_directory": "data/saved",
+  "image_size": [
+    224,
+    224
+  ],
+  "last_feature_layer": "stage4_block2_out",
+  "review_threshold": 0.8,
+  "ambiguous_pairs": [
+    [
+      "bacterial_mango",
+      "scab_mango"
+    ]
+  ],
+  "default_top_k": 3,
+  "gradcam_alpha": 0.42,
+  "webrtc": {
+    "stun_url": "stun:stun.l.google.com:19302",
+    "default_frame_interval": 6,
+    "min_frame_interval": 2,
+    "max_frame_interval": 15
+  }
+}

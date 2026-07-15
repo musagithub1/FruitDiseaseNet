@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: fruitdiseasenet
+    runtime: docker
+    plan: starter
+    healthCheckPath: /_stcore/health
+    envVars:
+      - key: FRUITDISEASENET_DATA_DIR
+        value: /app/data/saved
+      - key: TF_CPP_MIN_LOG_LEVEL
+        value: "2"
+    disk:
+      name: fruitdiseasenet-results
+      mountPath: /app/data/saved
+      sizeGB: 1
